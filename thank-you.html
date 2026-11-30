@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank You | Bethel Baptist Church</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .ty { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 40px 16px; background: var(--ink); color: rgba(255,255,255,.85); position: relative; overflow: hidden; }
+    .ty > div { position: relative; }
+    .ty h1 { color: #fff; font-size: clamp(2.6rem, 7vw, 4.5rem); font-weight: 800; letter-spacing: -.04em; }
+    .ty p { max-width: 520px; margin: 0 auto 2em; }
+    .ty .brand-mark { margin: 0 auto 24px; width: 56px; height: 56px; border-radius: 16px; }
+    .ty .brand-mark svg { width: 28px; height: 28px; }
+  </style>
+</head>
+<body>
+  <main class="ty">
+    <div class="blob blob-d" aria-hidden="true"></div>
+    <div>
+      <span class="brand-mark reveal-load" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10.5 3h3v5.5H19v3h-5.5V21h-3v-9.5H5v-3h5.5z"/></svg></span>
+      <h1 class="reveal-load" style="--d:.1s">Thank <span class="grad-text">you!</span></h1>
+      <p class="reveal-load" style="--d:.3s">Your message has been received. Someone from Bethel Baptist Church will be in touch soon. We'd love to meet you!</p>
+      <a href="/" class="btn btn-primary reveal-load" style="--d:.5s">Back to Home</a>
+    </div>
+  </main>
+</body>
+</html>
